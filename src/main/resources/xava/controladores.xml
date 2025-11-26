@@ -1,0 +1,23 @@
+ <?xml version = "1.0" encoding = "ISO-8859-1"?>
+
+<!DOCTYPE controladores SYSTEM "dtds/controladores.dtd">
+
+<controladores>
+    
+    <!-- Variable de entorno: 
+    <var-entorno nombre="Report_ANYO_DEFECTO" valor="2015"/>
+    -->
+    
+    <!-- Objeto de sesión:
+    <Objeto nombre="Report_anyoActivo" clase="java.lang.Integer" valor="2015" 
+            ambito="global"/>
+    -->
+
+   <controlador nombre="TuPrimeraEntidad">
+        <hereda-de controlador="Typical"/>
+        <accion nombre="printCustomReport" icono="printer" modo="list"
+                clase="edu.uam.ni.Report.actions.PrintMyCustomReportAction"/>
+    </controlador>
+
+    
+</controladores>
